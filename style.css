@@ -120,6 +120,30 @@ img {
 
 }
 
+.tiktok-btn {
+    display: inline-block;
+    margin-top: 70px;
+    margin-bottom: 30px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #111827, #1f2937);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(17, 24, 39, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.tiktok-btn:hover,
+.tiktok-btn:focus {
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(17, 24, 39, 0.35);
+}
+
 .cake {
     transform: translateY(-50%);
     transform: translateX(-50%);
